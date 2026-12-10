@@ -1,85 +1,83 @@
 # Password Strength Checker
 
-A Java Swing-based desktop application that evaluates password strength and helps users create stronger and more secure passwords.
+A Java Swing-based desktop application that evaluates password strength and helps users create stronger, more secure passwords.
+
+## About the Project
+
+This project was developed as part of an **Internal Assessment for the Programming Paradigms subject**.
+
+The application focuses on evaluating password security through various parameters, including password length, uppercase letters, numbers, and special characters.
+
+The current version is the result of a **vibe-coding session**, where the application was developed using prompts provided by me and code generated through ChatGPT's responses.
+
+This repository represents the initial AI-assisted implementation of the project. I plan to independently explore the code, understand its implementation, make my own modifications, and introduce additional features as I continue developing my programming skills.
 
 ## Features
 
 - Real-time password strength evaluation.
 - Password length validation.
-- Uppercase and lowercase letter detection.
-- Number and special character detection.
-- Visual password strength progress bar.
+- Uppercase letter detection.
+- Number detection.
+- Special character detection.
+- Visual password strength indicator.
 - Security checklist with five requirements.
 - Random strong password generator.
 - Copy password functionality.
 - Show/Hide password option.
 - Reset password functionality.
 - Light Mode and Dark Mode toggle.
-- Professional and user-friendly interface.
+- Simple and user-friendly graphical interface.
 
 ## Technologies Used
 
-- Java
-- Java Swing
-- Java AWT
-- Apache NetBeans IDE 25
+- **Programming Language:** Java
+- **GUI Framework:** Java Swing
+- **IDE:** Apache NetBeans IDE 25
+- **Version Control:** Git and GitHub
 
-## Password Evaluation Criteria
+## How It Works
 
-The application evaluates passwords using five security checks:
+The application evaluates a password based on five security checks:
 
-| Criteria | Description |
-|---|---|
-| Length | At least 8 characters |
-| Extended Length | At least 12 characters |
-| Uppercase | Contains an uppercase letter |
-| Number | Contains a numeric digit |
-| Special Character | Contains a special symbol |
+1. Contains at least 8 characters.
+2. Contains at least 12 characters.
+3. Contains an uppercase letter.
+4. Contains a number.
+5. Contains a special character.
 
-Each satisfied requirement contributes one point to the total security score.
+Each satisfied condition contributes to the overall security score. The application displays the result through a visual strength indicator and a security checklist.
 
-## Application Interface
+## Running the Application
 
-The application provides an interactive graphical interface with:
-- Password input field.
-- Password visibility toggle.
-- Real-time strength indicator.
-- Security requirements checklist.
-- Password generation and copy buttons.
-- Light and dark appearance modes.
+1. Clone or download this repository.
+2. Open Apache NetBeans IDE.
+3. Select **File → Open Project**.
+4. Navigate to the downloaded project folder.
+5. Open the project.
+6. Locate and run `PasswordStrengthChecker.java`.
 
-## How to Run
+## Development Approach and Acknowledgement
 
-1. Clone this repository:
+This project began as an AI-assisted, vibe-coded development session.
 
-   ```bash
-   git clone https://github.com/Ruhan1007/password-strength-checker.git
-   ```
+The initial source code was generated through a series of prompts and ChatGPT outputs. The prompts guided the application structure, interface design, functionality, and implementation.
 
-2. Open Apache NetBeans IDE 25.
-3. Select File → Open Project.
-4. Choose the downloaded project folder.
-5. Open the Java source file.
-6. Run the application.
+I intend to use this initial version as a learning foundation, study the implementation, make independent additions, and improve the application through my own coding efforts.
 
-## Project Structure
+**The repository will be made public again after I complete my planned independent additions and modifications.**
 
-```text
-Password-Strength-Checker/
-├── nbproject/
-├── src/
-├── build.xml
-└── manifest.mf
-```
+## Current Project Status
 
-## Project Objective
+- Initial implementation completed.
+- Java Swing interface developed.
+- Core password evaluation features implemented.
+- Light and Dark Mode available.
+- Further independent development and improvements planned.
 
-To develop a functional Java Swing application demonstrating graphical user interface development, event handling, conditional logic, string manipulation and password validation.
+## Repository
 
-## Developer
+[GitHub Repository](https://github.com/Ruhan1007/password-strength-checker)
 
-**Ruhan Singh Kharayat**
+---
 
-## License
-
-This project is developed for educational and academic purposes.
+*Developed as part of an academic Internal Assessment for Programming Paradigms.*
